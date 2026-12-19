@@ -1,2 +1,5 @@
 def normalize_tag(text):
-    return text.lower()
+    tag = text.strip().lower()
+    if not tag:
+        raise ValueError("Tag cannot be empty")
+    return tag
